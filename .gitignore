@@ -1,0 +1,17 @@
+# Python (legacy-python)
+.venv/
+__pycache__/
+
+# .NET
+bin/
+obj/
+.vs/
+*.user
+
+# 設定や鍵はリポジトリに入れない (実物は %APPDATA%\Roomtone\settings.json)
+settings.json
+*.local.json
+.env
+
+# Rust
+target/
